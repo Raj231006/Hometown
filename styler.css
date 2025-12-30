@@ -1,0 +1,26 @@
+body{
+    
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    margin:100px;
+    font-weight: bold;
+    font-style: italic;
+
+}
+.parent{
+    justify-content: space-around;
+    margin:0px auto;
+    width:400px;
+    text-align: center;
+    background-color:#F7E396;
+    border:1px,solid black;
+    border-bottom:6px solid #c48e8f;
+    display:flex;
+    padding:20px;
+    
+    
+}
+.first{
+    
+    width:150px;
+    
+}
